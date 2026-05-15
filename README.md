@@ -1,4 +1,4 @@
-# veeam-petstore-tests
+# veeam-petstore-tests ![CI](https://github.com/Yerkkee/veeam-petstore-tests/actions/workflows/ci.yml/badge.svg)
 
 Test automation project for the Store section of [Petstore API](https://petstore.swagger.io).
 Covers inventory and order endpoints using Java and RestAssured.
