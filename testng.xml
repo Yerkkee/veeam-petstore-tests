@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Petstore Store Suite" verbose="1">
+
+    <test name="Inventory Tests">
+        <classes>
+            <class name="com.yerke.petstore.StoreInventoryTest"/>
+        </classes>
+    </test>
+
+    <test name="Order Tests">
+        <classes>
+            <class name="com.yerke.petstore.StoreOrderTest"/>
+        </classes>
+    </test>
+
+    <test name="Order Negative Tests">
+        <classes>
+            <class name="com.yerke.petstore.StoreOrderNegativeTest"/>
+        </classes>
+    </test>
+
+</suite>
